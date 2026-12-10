@@ -4,8 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Situação problema</title>
+    <link rel="stylesheet" href="atividade_DOM.css">
 </head>
 <body>
+
+    <div id="alterarHeader">
+    <header>Sistema de cadastrar alunos</header>
+    </div>
+
+    <div class="formulario">
 
     <label>Nome:</label>
     <input type="text" 
@@ -36,9 +43,19 @@
 
     <label>Turma:</label>
     <input type="text" 
-    id=""turma
-    placeholder="insira sua turma">
+    id="turma"
+    placeholder="Insira sua turma">
     <br><br>
+
+    <div class="botao">  
+        <button onclick="cadastrar()">cadastrar</button>
+    </div>  
+
+    </div>
+
+    <footer>
+        <p>Desevolvido por: Alice Lima | 2026 </p>
+    </footer>
 
     <script src="atividade_DOM.js"></script>
 </body>
